@@ -1,0 +1,8 @@
+CREATE TABLE estudiante(
+	idAula INT PRIMARY KEY,
+    piso INT,
+    cantidad_equipos INT,
+    denominativo
+)
+
+INSERT INTO estudiante (idAula, piso, cantidad_equipos, denominativo) VALUES(1,3,6, "lasin")
